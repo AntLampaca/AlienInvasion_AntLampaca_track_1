@@ -120,7 +120,7 @@ class GameLogic:
         """
         for row in range(10):
             for col in range(5):
-                x = screen_width - 300 + col * 80
+                x = screen_width - 400 + col * 80
                 y = 50 + row * 60
                 enemy = Enemy((x, y))
                 self.enemies.add(enemy)
